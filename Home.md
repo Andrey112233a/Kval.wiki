@@ -20,6 +20,109 @@
 ![image](https://user-images.githubusercontent.com/85937666/176611970-ff3f9697-30d0-47bd-b1f1-d98429f0d58d.png)
 тестирование окна добавления новой записи
 
+<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<style>
+<!--tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1.0px;
+	padding-right:1.0px;
+	padding-left:1.0px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:18.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;}
+.oa1
+	{border-top:1.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:3.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#B31166;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa2
+	{border-top:3.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:1.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#B31166;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa3
+	{border-top:3.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:1.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#E5CCD3;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa4
+	{border:1.0pt solid white;
+	background:#B31166;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa5
+	{border:1.0pt solid white;
+	background:#F2E7EA;
+	mso-pattern:auto none;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa6
+	{border:1.0pt solid white;
+	background:#F2E7EA;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+-->
+</style>
+</head>
+
+<body>
+<!--StartFragment-->
+
+
+
+ID | Исходные данные | Цель | Описание | Ожидаемый результат | Результат
+-- | -- | -- | -- | -- | --
+1 | Окно   авторизации | Тестирование   окна авторизации. | Тестирован-ие   взаимодействия пользователя и ответной реакции окна авторизации | Переход   пользователя в его личный кабинет. | Переход   пользователя в его личный кабинет, рисунок 11.
+2 | Окно   авторизации | Тестирование   окна авторизации. | Некорректные   данные. | Появление   всплывающего окна с сообщением «Неверный логин или пароль». | Появление   всплывающего окна с сообщением об ошибке, рисунок 12.
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
 
 
 
