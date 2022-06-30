@@ -3,7 +3,7 @@
 Диаграмма вариантов использования
 ![image](https://user-images.githubusercontent.com/85937666/176611100-b8a8a8b8-abe5-4581-81bf-3f4965847683.png)
 диаграмма классов 
-![image](https://user-images.githubusercontent.com/85937666/176611153-7b9c0e6a-daf0-4af1-b226-8c6817b1b396.png)
+![image](https://user-images.githubusercontent.com/85937666/176612442-59f64521-9889-4f4a-aa53-3b771da11e5e.png)
 диаграмма компонентов
 ![image](https://user-images.githubusercontent.com/85937666/176612054-7290157b-4d17-4d61-bc96-1f24c0234d40.png)
 Тестовый граф
